@@ -1,0 +1,129 @@
+{
+  "metadata": {
+    "company": "CelebraForm",
+    "description": "FAQ fictício de uma empresa de formaturas",
+    "language": "pt-BR",
+    "version": "1.0"
+  },
+  "intents": [
+    {
+      "tag": "saudacao",
+      "name": "Saudação",
+      "patterns": ["Olá", "Oi", "Oi, tudo bem?", "Bom dia", "Boa tarde", "Boa noite", "Olá, preciso de ajuda"],
+      "responses": ["Olá! Eu sou o assistente virtual da CelebraForm. Como posso ajudar com sua formatura?", "Oi! Que bom ter você por aqui. Posso tirar dúvidas sobre pacotes, pagamentos, eventos e contratos."],
+      "suggestions": ["Quais pacotes vocês oferecem?", "Como funciona o pagamento?", "Quero solicitar um orçamento"]
+    },
+    {
+      "tag": "apresentar_empresa",
+      "name": "Sobre a empresa",
+      "patterns": ["Quem é a CelebraForm?", "O que a empresa faz?", "Quero conhecer a empresa", "Vocês organizam formaturas?", "Como a CelebraForm funciona?"],
+      "responses": ["A CelebraForm é uma empresa fictícia especializada em experiências de formatura. Organizamos eventos, baile, cerimônia, ensaios fotográficos e suporte às comissões de formandos."],
+      "suggestions": ["Quais serviços estão inclusos?", "Quais pacotes vocês oferecem?"]
+    },
+    {
+      "tag": "pacotes",
+      "name": "Pacotes disponíveis",
+      "patterns": ["Quais pacotes vocês oferecem?", "Quero conhecer os pacotes", "Que opções de pacote existem?", "Quais são os planos de formatura?", "Tem pacote completo?", "Quais serviços posso contratar?"],
+      "responses": ["Trabalhamos com três opções fictícias: Essencial (cerimônia e suporte), Celebra (cerimônia, baile e fotos) e Experiência Completa (cerimônia, baile, ensaios, convites e itens personalizados). A proposta é ajustada ao tamanho e ao perfil da turma."],
+      "suggestions": ["O que está incluso nos pacotes?", "Quero solicitar um orçamento", "Posso personalizar o pacote?"]
+    },
+    {
+      "tag": "preco_orcamento",
+      "name": "Preços e orçamento",
+      "patterns": ["Qual é o preço?", "Quanto custa a formatura?", "Quero solicitar um orçamento", "Vocês podem enviar um orçamento?", "Qual o valor dos pacotes?", "Quanto vou pagar?", "Quero saber o custo"],
+      "responses": ["O valor depende do número de participantes, cidade, serviços escolhidos e data do evento. Para uma proposta fictícia personalizada, a comissão pode informar curso, quantidade estimada de formandos e previsão da formatura em uma reunião com nosso time."],
+      "suggestions": ["Como agendo uma reunião?", "Posso parcelar o pagamento?", "Quais pacotes vocês oferecem?"]
+    },
+    {
+      "tag": "pagamento",
+      "name": "Formas de pagamento",
+      "patterns": ["Quais formas de pagamento são aceitas?", "Como funciona o pagamento?", "Posso pagar por boleto?", "Aceitam cartão?", "Quais meios de pagamento vocês usam?", "Como eu pago as parcelas?"],
+      "responses": ["No exemplo da CelebraForm, os pagamentos podem ser feitos por boleto, PIX ou cartão, conforme as condições do contrato. A comissão recebe um cronograma com todos os vencimentos e canais de atendimento."],
+      "suggestions": ["Posso parcelar o pagamento?", "Onde acesso meu contrato?"]
+    },
+    {
+      "tag": "parcelamento",
+      "name": "Parcelamento",
+      "patterns": ["Posso parcelar o pagamento?", "Em quantas vezes posso pagar?", "Vocês fazem parcelamento?", "Dá para dividir o valor?", "Quero pagar em parcelas", "Tem plano mensal?"],
+      "responses": ["Sim. Em nosso cenário fictício, o plano pode ser parcelado até a data do evento, com quantidade de parcelas definida na negociação da turma. As regras, juros e vencimentos devem constar claramente no contrato."],
+      "suggestions": ["Como funciona o pagamento?", "Quero solicitar um orçamento"]
+    },
+    {
+      "tag": "contrato",
+      "name": "Contrato",
+      "patterns": ["Como funciona o contrato?", "Onde vejo meu contrato?", "O contrato é individual?", "Quais são as cláusulas?", "Preciso assinar contrato?", "Como assino o contrato?"],
+      "responses": ["A contratação é formalizada por contrato, com serviços, valores, cronograma e responsabilidades descritos de forma transparente. Neste projeto, dúvidas sobre cláusulas específicas são encaminhadas ao atendimento humano, pois exigem análise do documento."],
+      "suggestions": ["Quero falar com um atendente", "Como funciona o pagamento?"]
+    },
+    {
+      "tag": "prazo_contratacao",
+      "name": "Prazo para contratação",
+      "patterns": ["Qual é o prazo para contratar?", "Quando devemos fechar o contrato?", "Com quanta antecedência contratar?", "Ainda dá tempo de organizar a formatura?", "Qual o melhor momento para contratar?", "Tem prazo de inscrição?"],
+      "responses": ["Quanto antes a turma contratar, mais opções terá de fornecedores, locais e parcelamento. Como referência educacional, recomendamos que a comissão inicie o planejamento entre 12 e 24 meses antes da formatura."],
+      "suggestions": ["Como agendo uma reunião?", "Quais pacotes vocês oferecem?"]
+    },
+    {
+      "tag": "servicos_inclusos",
+      "name": "Serviços inclusos",
+      "patterns": ["O que está incluso nos pacotes?", "Quais serviços estão inclusos?", "O pacote inclui fotos?", "O que a empresa organiza?", "Vocês cuidam de tudo?", "Quais itens fazem parte do plano?"],
+      "responses": ["Os serviços variam conforme o pacote, mas podem incluir planejamento, cerimônia, baile, decoração, fotografia, ensaio, convites e suporte à comissão. A relação final precisa estar detalhada na proposta e no contrato."],
+      "suggestions": ["Quais pacotes vocês oferecem?", "Como funciona o ensaio de fotos?"]
+    },
+    {
+      "tag": "ensaio_fotos",
+      "name": "Fotos e ensaio",
+      "patterns": ["Como funciona o ensaio de fotos?", "Vocês fazem fotos da turma?", "Tem álbum de formatura?", "Quero saber sobre as fotografias", "Quando é o ensaio?", "As fotos estão inclusas?"],
+      "responses": ["O pacote pode prever ensaio coletivo e individual, cobertura dos eventos e opções de álbum digital ou impresso. Datas, quantidade de fotos e produtos escolhidos são alinhados com a comissão e registrados na proposta."],
+      "suggestions": ["O que está incluso nos pacotes?", "Quero solicitar um orçamento"]
+    },
+    {
+      "tag": "local_evento",
+      "name": "Local do evento",
+      "patterns": ["Onde será o baile?", "Como escolhem o local do evento?", "Posso sugerir um salão?", "Qual é o local da cerimônia?", "Vocês reservam o espaço?", "Onde acontece a festa?"],
+      "responses": ["A escolha do local considera capacidade, acessibilidade, orçamento e preferência da turma. A CelebraForm apresenta opções e conduz a negociação; a decisão final deve seguir o processo definido pela comissão."],
+      "suggestions": ["Quantos convidados posso levar?", "Quero solicitar um orçamento"]
+    },
+    {
+      "tag": "convidados",
+      "name": "Convidados",
+      "patterns": ["Quantos convidados posso levar?", "Posso levar acompanhante?", "Como funcionam os convites?", "Tem limite de convidados?", "Como compro convite extra?", "Meus familiares podem ir?"],
+      "responses": ["A quantidade de convidados e a disponibilidade de convites extras dependem do local e do pacote contratado. A comissão recebe as regras e os prazos de solicitação com antecedência."],
+      "suggestions": ["Como escolhem o local do evento?", "Quero falar com um atendente"]
+    },
+    {
+      "tag": "cancelamento",
+      "name": "Cancelamento e alteração",
+      "patterns": ["Como cancelar meu contrato?", "Posso desistir da formatura?", "Quero alterar meu plano", "Qual a política de cancelamento?", "Posso trocar de pacote?", "Como faço uma alteração?"],
+      "responses": ["Solicitações de cancelamento ou alteração devem ser avaliadas pelo atendimento humano conforme as condições contratuais. Posso encaminhar você para esse canal e recomendar que tenha seu número de contrato em mãos."],
+      "suggestions": ["Quero falar com um atendente", "Onde vejo meu contrato?"]
+    },
+    {
+      "tag": "agendamento",
+      "name": "Agendamento de reunião",
+      "patterns": ["Como agendo uma reunião?", "Quero marcar uma conversa", "Posso falar com um consultor?", "Como solicitar atendimento?", "Quero agendar uma apresentação", "Marcar reunião com a empresa"],
+      "responses": ["Para este protótipo, o agendamento é simulado: a comissão deve informar curso, número aproximado de alunos, cidade e período previsto para a formatura. Um consultor então combina o melhor horário para a apresentação."],
+      "suggestions": ["Quero solicitar um orçamento", "Quero falar com um atendente"]
+    },
+    {
+      "tag": "suporte_humano",
+      "name": "Atendimento humano",
+      "patterns": ["Quero falar com um atendente", "Preciso de uma pessoa", "Falar com suporte", "Quero atendimento humano", "Me passe um telefone", "Preciso falar com um consultor"],
+      "responses": ["Claro! Em uma implantação real, esta etapa abriria um chamado ou encaminharia a conversa ao WhatsApp da equipe. Para o projeto, registre o pedido da comissão e direcione-o ao canal de atendimento definido pela empresa."],
+      "suggestions": ["Como agendo uma reunião?", "Como funciona o contrato?"]
+    },
+    {
+      "tag": "agradecimento",
+      "name": "Agradecimento",
+      "patterns": ["Obrigado", "Obrigada", "Valeu", "Agradeço a ajuda", "Muito obrigado", "Era só isso"],
+      "responses": ["Por nada! Boa organização para a turma — e conte com a CelebraForm sempre que surgir uma nova dúvida.", "Eu que agradeço! Estou por aqui para ajudar a transformar esse momento em uma celebração especial."],
+      "suggestions": ["Quais pacotes vocês oferecem?", "Quero falar com um atendente"]
+    },
+    {
+      "tag": "despedida",
+      "name": "Despedida",
+      "patterns": ["Tchau", "Até logo", "Até mais", "Falou", "Encerrar conversa", "Vou sair"],
+      "responses": ["Até logo! Quando precisar, volte para tirar mais dúvidas sobre a formatura.", "Tchau! Espero que a organização da turma seja incrível."],
+      "suggestions": ["Quais pacotes vocês oferecem?", "Como agendo uma reunião?"]
+    }
+  ]
+}

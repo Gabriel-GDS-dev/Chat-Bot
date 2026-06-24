@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Assistente virtual da CelebraForm para dúvidas sobre formaturas.">
+    <title>CelebraForm Bot | Atendimento de Formaturas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">ATENDIMENTO INTELIGENTE</p>
+        <h1 id="page-title">Sua formatura começa com uma boa conversa.</h1>
+        <p class="hero-copy">Tire dúvidas sobre pacotes, eventos e planejamento com o assistente virtual da CelebraForm.</p>
+        <div class="stats" aria-label="Informações do modelo">
+          <span>{{ total_intents }} intenções</span>
+          <span>{{ total_training_phrases }} frases de treinamento</span>
+          <span>Português · NLTK</span>
+        </div>
+      </section>
+
+      <section class="chat-card" aria-label="Conversa com o assistente virtual">
+        <header class="chat-header">
+          <div class="bot-mark" aria-hidden="true">C</div>
+          <div>
+            <p class="online"><span></span> Online agora</p>
+            <h2>CelebraForm Bot</h2>
+          </div>
+          <button id="clear-button" class="clear-button" type="button" title="Limpar conversa">Limpar</button>
+        </header>
+
+        <div id="chat-messages" class="chat-messages" aria-live="polite">
+          <article class="message bot-message">
+            <p>Olá! Sou o assistente da CelebraForm. Posso ajudar a planejar a celebração da sua turma. O que você gostaria de saber?</p>
+          </article>
+        </div>
+
+        <div id="suggestions" class="suggestions" aria-label="Perguntas sugeridas">
+          <button type="button">Quais pacotes vocês oferecem?</button>
+          <button type="button">Como funciona o pagamento?</button>
+          <button type="button">Quero solicitar um orçamento</button>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+          <label class="sr-only" for="message-input">Digite sua mensagem</label>
+          <input id="message-input" name="message" type="text" maxlength="500" autocomplete="off" placeholder="Digite sua dúvida aqui…" required>
+          <button id="send-button" type="submit">Enviar <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="privacy-note">Protótipo acadêmico: não envie dados pessoais ou informações contratuais.</p>
+      </section>
+    </main>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>
